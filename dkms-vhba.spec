@@ -6,7 +6,7 @@
 Summary:	Virtual SCSI HBA kernel module
 Name:		dkms-vhba
 # Sync version with cdemu because there's no version for module
-Version:	20250329
+Version:	20260313
 Release:	1
 Group:		System/Kernel and hardware
 License:	GPLv2+
@@ -37,7 +37,7 @@ true
 #----------------------------------------------------------------------------
 
 %prep
-%autosetup -n %{oname}-%{version} -p1
+%autosetup -n vhba-module-20260313 -p1
 rm -rf debian
 
 %build
