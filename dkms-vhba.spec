@@ -7,10 +7,10 @@ Summary:	Virtual SCSI HBA kernel module
 Name:		dkms-vhba
 # Sync version with cdemu because there's no version for module
 Version:	20260313
-Release:	1
+Release:	2
 Group:		System/Kernel and hardware
 License:	GPLv2+
-Url:		https://cdemu.sourceforge.net/
+Url:		https://cdemu.sourceforge.io/
 Source0:	https://downloads.sourceforge.net/cdemu/%{oname}-%{version}.tar.xz
 Source10:	%{name}.rpmlintrc
 
